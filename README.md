@@ -17,7 +17,7 @@ Mirror Pro dibangun di atas **[scrcpy](https://github.com/Genymobile/scrcpy)** s
 
 ##  Fitur Utama
 
-- ** macOS Liquid Glass UI**  
+- **macOS Liquid Glass UI**  
   Tampilan gelap modern dengan kartu kaca transparan, *traffic-light window controls*, *segmented control*, dan *iOS-style toggle switches*.
 - ** Auto-Detect Perangkat ADB**  
   Mendeteksi perangkat Android yang terhubung via USB secara otomatis di background dan menargetkan serial perangkat (`-s <serial>`) secara akurat.

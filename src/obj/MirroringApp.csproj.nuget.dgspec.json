@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "restore": {
+    "e:\\A Projek\\mirroring android\\MirroringApp\\src\\MirroringApp.csproj": {}
+  },
+  "projects": {
+    "e:\\A Projek\\mirroring android\\MirroringApp\\src\\MirroringApp.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "e:\\A Projek\\mirroring android\\MirroringApp\\src\\MirroringApp.csproj",
+        "projectName": "MirroringApp",
+        "projectPath": "e:\\A Projek\\mirroring android\\MirroringApp\\src\\MirroringApp.csproj",
+        "packagesPath": "C:\\Users\\Arjuna\\.nuget\\packages\\",
+        "outputPath": "e:\\A Projek\\mirroring android\\MirroringApp\\src\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "e:\\A Projek\\mirroring android\\MirroringApp\\NuGet.Config",
+          "C:\\Users\\Arjuna\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "Preset": "gaming",
+  "Resolution": 0,
+  "Fps": 0,
+  "Bitrate": 0,
+  "Codec": 1,
+  "Borderless": true,
+  "Fullscreen": false,
+  "StayAwake": true,
+  "TurnScreenOff": false,
+  "NoControl": false,
+  "AudioMode": 0,
+  "AutoRestart": false
+}

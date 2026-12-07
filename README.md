@@ -1,4 +1,5 @@
 #  Mirror Pro — by Arrafi
+<img width="840" height="520" alt="image" src="https://github.com/user-attachments/assets/617ef8f6-88d0-436d-94e1-0fbf0351801d" />
 
 **Mirror Pro** adalah aplikasi desktop Windows berbasis **WPF (.NET 8)** dengan antarmuka **macOS Liquid Glass** yang dibuat oleh **Arrafi** untuk mengontrol **scrcpy** dan **ADB** secara praktis tanpa perlu mengetik perintah di terminal.
 
